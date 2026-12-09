@@ -48,7 +48,7 @@ The main objective of this project is to develop a program that searches for all
 ### 1. Clone the Repository
 
 ```bash
-git clone 
+git clone https://github.com/SochanaPudi/Anagram_Search
 ```
 
 ### 2. Navigate to the Project Folder
